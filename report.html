@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Project Report — WSEiZ Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><div class="logo">W</div>WSEiZ Portal</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">← Back to Website</a>
+        <a href="admin.html">Admin Panel</a>
+      </div>
+      <div class="nav-cta">
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a><span>/</span><span>Project Report</span>
+    </div>
+    <h1>Project Report</h1>
+    <p>University Academic Connection Portal — WSEiZ Warsaw. Complete project documentation for the academic HTML/CSS/JavaScript assignment.</p>
+  </div>
+</div>
+
+<main class="section">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:start;gap:32px">
+
+      <div class="card report-section">
+
+        <h2>1. Project Introduction</h2>
+        <p>This project is a complete static university portal inspired by WSEiZ — Wyższa Szkoła Ekologii i Zarządzania w Warszawie. The website presents academic information, programmes, blog posts, events, gallery, contact form and a fully functional local admin panel.</p>
+
+        <h2>2. Project Topic</h2>
+        <p><strong>Connection with Academic University</strong> — a digital platform connecting students with university services and academic information, modelled on a real Polish higher education institution.</p>
+
+        <h2>3. Main Goal</h2>
+        <p>To create a modern, responsive and realistic academic portal that is easy to navigate and contains all required elements as per the project specification, while also demonstrating professional front-end development skills.</p>
+
+        <h2>4. Technologies Used</h2>
+        <ul>
+          <li><strong>HTML5</strong> — semantic structure and accessibility</li>
+          <li><strong>CSS3</strong> — custom design system, responsive grid, animations</li>
+          <li><strong>JavaScript (ES6+)</strong> — interactivity, CRUD operations, DOM manipulation</li>
+          <li><strong>localStorage API</strong> — persistent client-side data storage for admin panel</li>
+          <li><strong>IntersectionObserver API</strong> — scroll-triggered reveal animations</li>
+          <li><strong>Google Fonts (Inter)</strong> — professional typography</li>
+        </ul>
+
+        <h2>5. Website Structure</h2>
+        <ul>
+          <li><strong>index.html</strong> — Homepage with hero, features, programs, blog, events</li>
+          <li><strong>about.html</strong> — Mission, values, faculties and university facts</li>
+          <li><strong>programs.html</strong> — Filterable programme catalogue with cards</li>
+          <li><strong>blog.html</strong> — Blog with live search functionality</li>
+          <li><strong>events.html</strong> — Interactive April 2026 calendar + event list</li>
+          <li><strong>gallery.html</strong> — Photo gallery with hover overlays and video</li>
+          <li><strong>contact.html</strong> — Application form with localStorage submission</li>
+          <li><strong>admin.html</strong> — Full CRUD admin panel (programs, posts, events, messages)</li>
+          <li><strong>report.html</strong> — This project documentation page</li>
+        </ul>
+
+        <h2>6. Admin Panel</h2>
+        <p>The admin panel allows full management of portal content without a backend server. Data persists in the browser's localStorage. Features include: dashboard statistics, programme CRUD, blog post CRUD, event CRUD, contact message inbox, and portal settings configuration.</p>
+
+      </div>
+
+      <div>
+        <div class="card report-section" style="margin-bottom:22px">
+          <h2 style="margin-top:0;border-top:0;padding-top:0">7. Requirements Checklist</h2>
+          <div class="table-wrap" style="margin-top:14px">
+            <table>
+              <tr><th>Requirement</th><th>Status</th><th>Location</th></tr>
+              <tr><td>6+ subpages</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>About, Programs, Blog, Events, Gallery, Contact</td></tr>
+              <tr><td>Table element</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>Home, Programs, Contact, Events</td></tr>
+              <tr><td>List element</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>Home, About, Programs, Contact</td></tr>
+              <tr><td>References</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>Home, About, Contact</td></tr>
+              <tr><td>Embedded video</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>Home, Gallery</td></tr>
+              <tr><td>Image placeholders</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>Gallery, Blog</td></tr>
+              <tr><td>Blog page</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>blog.html</td></tr>
+              <tr><td>Calendar</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>events.html</td></tr>
+              <tr><td>Navigation menu</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>All pages</td></tr>
+              <tr><td>Download element</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>Home, Contact, Events</td></tr>
+              <tr><td>Admin panel (JS)</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>admin.html</td></tr>
+              <tr><td>Contact form</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>contact.html</td></tr>
+              <tr><td>Responsive design</td><td style="color:var(--green-dark);font-weight:700">✓ Yes</td><td>All pages (CSS)</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="card report-section">
+          <h2 style="margin-top:0;border-top:0;padding-top:0">8. JavaScript Features</h2>
+          <ul>
+            <li>Mobile hamburger menu (toggle)</li>
+            <li>Navbar shadow on scroll</li>
+            <li>Active navigation link detection</li>
+            <li>Scroll reveal animations (IntersectionObserver)</li>
+            <li>Animated number counters</li>
+            <li>Dynamic programme cards with filters</li>
+            <li>Blog live search</li>
+            <li>Dynamic event cards</li>
+            <li>Interactive April 2026 calendar</li>
+            <li>Contact form with validation</li>
+            <li>localStorage CRUD (programs, posts, events, messages)</li>
+            <li>Admin dashboard with live stats</li>
+            <li>File download (Student Guide, Calendar)</li>
+          </ul>
+
+          <h2>9. Design Description</h2>
+          <p>Deep navy blue (#071E3D) with vivid green (#0ECB81) accent. Inter typeface, card-based layout, smooth hover transitions, scroll animations. Fully responsive — adapts to mobile, tablet and desktop screens.</p>
+
+          <h2>10. Conclusion</h2>
+          <p>The project is ready to present as a professional static academic university portal satisfying all assignment requirements. The design is inspired by modern Polish university portals such as akademiata.pl, featuring a filterable programme catalogue, interactive calendar, dynamic blog and complete admin panel.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

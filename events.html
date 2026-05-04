@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Events — WSEiZ Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>📍 ul. Olszewska 12, 00-792 Warszawa</span>
+    <div class="topbar-links">
+      <a href="tel:+48220000000">+48 22 000 00 00</a>
+      <a href="report.html">Project Report</a>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><div class="logo">W</div>WSEiZ Portal</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="blog.html">Blog</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <div class="nav-cta">
+        <a class="btn btn-primary btn-sm" href="contact.html">Apply Now</a>
+        <button class="menu-btn" id="menuBtn">☰ Menu</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a><span>/</span><span>Events</span>
+    </div>
+    <h1>Events &amp; Calendar</h1>
+    <p>Interactive April 2026 calendar with academic events, open days and student workshops.</p>
+  </div>
+</div>
+
+<main class="section">
+  <div class="container">
+
+    <div class="grid grid-2" style="align-items:start">
+      <div class="reveal">
+        <div class="cal-wrap">
+          <div class="cal-header">
+            <h3>📅 April 2026</h3>
+            <span style="color:rgba(255,255,255,.6);font-size:14px">Click event days for details</span>
+          </div>
+          <div class="cal-grid" id="calendarGrid"></div>
+        </div>
+        <div style="margin-top:16px">
+          <button class="btn btn-outline" onclick="downloadCalendar()">⬇ Download Calendar (.txt)</button>
+        </div>
+      </div>
+
+      <div>
+        <h2 style="font-size:22px;font-weight:700;color:var(--navy);margin-bottom:18px">Upcoming Events</h2>
+        <div id="eventList" style="display:flex;flex-direction:column;gap:14px"></div>
+      </div>
+    </div>
+
+    <section style="margin-top:56px">
+      <h2 class="reveal" style="font-size:26px;font-weight:800;color:var(--navy);margin-bottom:20px">Events Schedule</h2>
+      <div class="table-wrap reveal">
+        <table>
+          <tr><th>Date</th><th>Event</th><th>Location</th><th>Description</th></tr>
+          <tr><td>2026-04-10</td><td>Open Day</td><td>Main Campus Hall</td><td>Programme presentations and admissions consultation.</td></tr>
+          <tr><td>2026-04-14</td><td>Career Workshop</td><td>Room 203</td><td>CV writing, LinkedIn and interview preparation.</td></tr>
+          <tr><td>2026-04-18</td><td>International Student Meeting</td><td>Student Hall</td><td>Networking and student support session.</td></tr>
+          <tr><td>2026-04-22</td><td>Project Presentation</td><td>Computer Lab B2</td><td>Academic web project evaluation and defence.</td></tr>
+          <tr><td>2026-04-26</td><td>Academic Conference</td><td>Auditorium</td><td>Sustainability and management research topics.</td></tr>
+          <tr><td>2026-04-28</td><td>Ecology Conference</td><td>Conference Room A</td><td>Annual student ecology research and poster session.</td></tr>
+        </table>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Don't Miss the Open Day</h2>
+    <p>Meet our lecturers, visit the campus and discover your future programme on 10 April 2026.</p>
+    <div class="cta-btns">
+      <a class="btn btn-secondary btn-lg" href="contact.html">Register Interest</a>
+      <a class="btn btn-white btn-lg" href="programs.html">Browse Programs</a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="brand footer-brand"><div class="logo">W</div>WSEiZ Portal</div>
+        <p class="footer-about">Student-focused information portal inspired by Wyższa Szkoła Ekologii i Zarządzania w Warszawie. Academic year 2026.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="programs.html">Study Programs</a></li>
+          <li><a href="events.html">Events Calendar</a></li>
+          <li><a href="blog.html">Blog &amp; News</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="report.html">Project Report</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>University</h4>
+        <ul>
+          <li><a href="about.html">About WSEiZ</a></li>
+          <li><a href="contact.html">Apply Now</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="admin.html">Admin Panel</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p class="footer-contact">ul. Olszewska 12<br>00-792 Warszawa<br><br>info@wseiz.example.pl<br>+48 22 000 00 00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 WSEiZ Academic Portal. Educational use only.</span>
+      <div class="footer-socials">
+        <a class="social-btn" href="#">f</a>
+        <a class="social-btn" href="#">in</a>
+        <a class="social-btn" href="#">ig</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

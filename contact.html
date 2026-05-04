@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contact — WSEiZ Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>📍 ul. Olszewska 12, 00-792 Warszawa</span>
+    <div class="topbar-links">
+      <a href="tel:+48220000000">+48 22 000 00 00</a>
+      <a href="report.html">Project Report</a>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><div class="logo">W</div>WSEiZ Portal</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="blog.html">Blog</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <div class="nav-cta">
+        <a class="btn btn-primary btn-sm" href="contact.html">Apply Now</a>
+        <button class="menu-btn" id="menuBtn">☰ Menu</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a><span>/</span><span>Contact</span>
+    </div>
+    <h1>Contact &amp; Application</h1>
+    <p>Send an application message or get in touch with our admissions team. Messages are saved locally and appear in the admin panel.</p>
+  </div>
+</div>
+
+<main class="section">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:start">
+
+      <div class="contact-info-card reveal">
+        <h3>University Contact</h3>
+        <div class="contact-row">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Address</h4>
+            <p>ul. Olszewska 12<br>00-792 Warszawa, Poland</p>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">📧</div>
+          <div>
+            <h4>Email</h4>
+            <p>info@wseiz.example.pl</p>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <p>+48 22 000 00 00</p>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">🕘</div>
+          <div>
+            <h4>Office Hours</h4>
+            <p>Mon–Fri: 09:00–16:00<br>Saturday: 09:00–13:00</p>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <div class="map-icon">🗺️</div>
+          <p>Google Maps<br><strong style="color:white">ul. Olszewska 12, Warsaw</strong><br>Central location · 5 min from Politechnika metro</p>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <h2>Application Form</h2>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:22px">Fill in the form below to express your interest in a programme. Your message will be saved and reviewed by the admissions team.</p>
+        <div id="formNotice" class="notice"></div>
+        <form id="contactForm">
+          <div class="form-grid" style="margin-bottom:16px">
+            <div class="form-group" style="margin-bottom:0">
+              <label class="form-label">First name *</label>
+              <input class="form-input" name="firstName" placeholder="Anna" required>
+            </div>
+            <div class="form-group" style="margin-bottom:0">
+              <label class="form-label">Last name *</label>
+              <input class="form-input" name="lastName" placeholder="Kowalska" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email address *</label>
+            <input class="form-input" name="email" type="email" placeholder="anna@example.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone number</label>
+            <input class="form-input" name="phone" type="tel" placeholder="+48 000 000 000">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Programme of interest *</label>
+            <select class="form-input" name="program" required>
+              <option value="">Select a programme…</option>
+              <option>Computer Science (Bachelor)</option>
+              <option>Management &amp; Marketing (Bachelor)</option>
+              <option>Architecture (Master)</option>
+              <option>Ecology &amp; Environmental Management (Bachelor)</option>
+              <option>Data Science &amp; AI (Master)</option>
+              <option>International Business (Bachelor)</option>
+              <option>Interior Design (Bachelor)</option>
+              <option>Sustainable Development (Master)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea class="form-input" name="message" placeholder="Any questions or additional information…"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%;border-radius:14px;padding:15px">Submit Application →</button>
+        </form>
+      </div>
+
+    </div>
+
+    <section style="margin-top:56px">
+      <h2 class="reveal" style="font-size:26px;font-weight:800;color:var(--navy);margin-bottom:20px">Department Contacts</h2>
+      <div class="table-wrap reveal">
+        <table>
+          <tr><th>Department</th><th>Room</th><th>Email</th><th>Opening Hours</th></tr>
+          <tr><td>Admissions Office</td><td>104</td><td>admissions@wseiz.example.pl</td><td>Mon–Fri 10:00–16:00</td></tr>
+          <tr><td>Dean's Office</td><td>101</td><td>dean@wseiz.example.pl</td><td>Mon–Fri 09:00–15:00</td></tr>
+          <tr><td>International Office</td><td>210</td><td>international@wseiz.example.pl</td><td>Mon–Fri 09:30–14:30</td></tr>
+          <tr><td>Student Services</td><td>106</td><td>students@wseiz.example.pl</td><td>Mon–Fri 09:00–16:00</td></tr>
+          <tr><td>Finance &amp; Fees</td><td>108</td><td>finance@wseiz.example.pl</td><td>Tue, Thu 10:00–14:00</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap" class="reveal">
+      <button class="btn btn-outline" onclick="downloadGuide()">⬇ Download Student Guide</button>
+    </div>
+    <p class="refs" style="margin-top:14px"><strong>References:</strong> University contact information model, academic service departments, student support structure, WSEiZ institutional materials.</p>
+
+  </div>
+</main>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Questions? We're Here to Help</h2>
+    <p>Our admissions team answers enquiries Monday to Friday, 09:00–16:00.</p>
+    <div class="cta-btns">
+      <a class="btn btn-secondary btn-lg" href="programs.html">View Programs</a>
+      <a class="btn btn-white btn-lg" href="events.html">Upcoming Events</a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="brand footer-brand"><div class="logo">W</div>WSEiZ Portal</div>
+        <p class="footer-about">Student-focused information portal inspired by Wyższa Szkoła Ekologii i Zarządzania w Warszawie. Academic year 2026.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="programs.html">Study Programs</a></li>
+          <li><a href="events.html">Events Calendar</a></li>
+          <li><a href="blog.html">Blog &amp; News</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="report.html">Project Report</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>University</h4>
+        <ul>
+          <li><a href="about.html">About WSEiZ</a></li>
+          <li><a href="contact.html">Apply Now</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="admin.html">Admin Panel</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p class="footer-contact">ul. Olszewska 12<br>00-792 Warszawa<br><br>info@wseiz.example.pl<br>+48 22 000 00 00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 WSEiZ Academic Portal. Educational use only.</span>
+      <div class="footer-socials">
+        <a class="social-btn" href="#">f</a>
+        <a class="social-btn" href="#">in</a>
+        <a class="social-btn" href="#">ig</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
